@@ -5,7 +5,7 @@
 | Nama | NIM | Kelas |
 |---|---|---|
 | Gigih Satrio | 2522105032 | 2TI02 |
-| Fajri | (belum diisi) | 2TI02 |
+| Fajri ahmad f | 2522105054 | 2TI02 |
 | Muhammad Farid | 2522105068 | 2TI02 |
 
 ## Fitur
